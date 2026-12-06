@@ -16,26 +16,26 @@
   position: relative;
 }
 
-.fukidashi::before {
+.fukidashi::before, .fukidashi::after{
   content: "";
   position: absolute;
-  bottom: -30px;
-  left: 30px;
   width: 0;
   height: 0;
+}
+
+.fukidashi::before {
+  bottom: -30px;
+  left: 30px;
   border-top: 30px solid #815a0a;
   border-left: 30px solid transparent;
   border-right: 30px solid transparent;
 }
 
 .fukidashi::after {
-  content: "";
-  position: absolute;
   bottom: -24px;
   left: 36px;
-  width: 0;
-  height: 0;
   border-top: 24px solid #fad396;
   border-left: 24px solid transparent;
   border-right: 24px solid transparent;
 }
+
