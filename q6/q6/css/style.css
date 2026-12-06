@@ -25,7 +25,6 @@ a {
 
 .navber {
   display: flex;
-  list-style: none;
 }
 
 .navber a {
